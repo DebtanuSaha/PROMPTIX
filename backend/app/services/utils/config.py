@@ -27,7 +27,7 @@ class Settings(BaseSettings):
     cors_origins = [
     "http://localhost:5173",
     "https://frontend-d9aq.onrender.com",
-    "http://localhost:3000",
+    "http://localhost:3000"
 ]
 
     # ---- Storage ----
