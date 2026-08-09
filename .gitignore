@@ -1,0 +1,53 @@
+# Local env files
+.venv
+backend/.env
+backend/.env.example
+.env
+
+# Python artifacts
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+
+
+
+# Uploaded files and generated output
+backend/uploads/
+backend/outputs/
+backend/e2e_output/
+
+
+
+
+# # --- Secrets - NEVER commit these ---
+# .env
+# .env.local
+# backend/.env
+# frontend/.env
+
+# # --- Backend ---
+# backend/.venv/
+# backend/venv/
+# backend/__pycache__/
+# backend/**/__pycache__/
+# backend/uploads/*
+# !backend/uploads/.gitkeep
+# backend/outputs/**/*
+# !backend/outputs/**/.gitkeep
+# backend/*.log
+# backend/test_*.py
+# backend/check_env.py
+
+# # --- Frontend ---
+# frontend/node_modules/
+# frontend/dist/
+# frontend/dist-ssr/
+# frontend/*.local
+
+# # --- OS / editor ---
+# .DS_Store
+# .vscode/
+# *.pyc
+

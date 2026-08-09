@@ -1,0 +1,20 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+python-dotenv
+motor
+pymongo
+aiofiles
+groq
+httpx
+requests
+dnspython
+
+# The following will be needed once AI features are implemented
+# (kept commented out for now since AI implementation is out of scope):
+# openai-whisper
+# groq
+# openai
+# ffmpeg-python
