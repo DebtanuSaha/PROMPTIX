@@ -23,13 +23,7 @@ class Settings(BaseSettings):
     port: int = 8000
 
     # ---- CORS ----
-    
-    cors_origins = [
-    "http://localhost:5173",
-    "https://frontend-d9aq.onrender.com",
-    "http://localhost:3000"
-]
-
+    cors_origins: str = "http://localhost:3000,http://localhost:5173"
     # ---- Storage ----
     upload_dir: str = "uploads"
     output_dir: str = "outputs"
