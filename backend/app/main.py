@@ -23,7 +23,7 @@ from fastapi.staticfiles import StaticFiles
 from app.api import clips, content, health, process, transcript, upload, videos
 from app.database.mongodb import close_mongo_connection, connect_to_mongo
 from app.database.schemas import create_indexes
-from app.services.utils.config import settings, cors_origins
+from app.services.utils.config import settings
 from app.services.utils.helpers import ensure_directory
 from app.services.utils.logger import get_logger
 
